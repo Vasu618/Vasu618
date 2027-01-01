@@ -1,6 +1,6 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/header-dark.svg"><img width="100%" alt="Jyoti Basu | Python developer working on data engineering and machine learning | IILM University, Computer Science 2028" src="./profile/cards/header-light.svg"></picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/about-dark.svg"><img width="100%" alt="I build live data pipelines, APIs, dashboards, demand forecasts and causal models. I’ve mentored 50+ students through Tech Spark Club." src="./profile/cards/about-light.svg"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/about-dark.svg"><img width="100%" alt="I build live data pipelines, APIs, dashboards, demand forecasts and causal models. My SQL copilot turns plain English into validated, read-only queries." src="./profile/cards/about-light.svg"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/stack-dark.svg"><img width="100%" alt="Python, PostgreSQL, Apache Kafka, FastAPI, Docker, TensorFlow, scikit-learn and Next.js" src="./profile/cards/stack-light.svg"></picture>
 
