@@ -50,7 +50,7 @@ hero+=path(grid,dim)+lit.map((d,i)=>motion(path(d,i%3?mint:fg),i*.095,'glow')).j
 hero+=txt(258,192,'Python developer  /  Data pipelines and ML applications',21,fg,600)+txt(258,221,'B.Tech Computer Science   ·   IILM University   ·   2028',17,muted)
 svg('header','Jyoti Basu • Python developer • Data engineering and machine learning',248,hero)
 let log=label(30,36,'ABOUT   /   git log')+txt(867,36,'main',15,muted,600,true,'end')
-const bio=['I turn live events into pipelines, APIs, and dashboards.','I build models for demand forecasting and causal inference.','I’ve mentored 50+ students through Tech Spark Club.']
+const bio=['I turn live events into pipelines, APIs, and dashboards.','I build models for demand forecasting and causal inference.','My SQL copilot turns plain English into validated, read-only queries.']
 bio.forEach((s,i)=>{let y=71+i*35;log+=motion((i<2?rect(40,y,2,35,border):'')+rect(35,y-6,12,12,accents[i],3)+txt(67,y+6,s,19),i*.21)})
 svg('about','About Jyoti Basu',173,log)
 let stack=label(30,36,'TOOLKIT')
