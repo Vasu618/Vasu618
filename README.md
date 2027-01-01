@@ -2,7 +2,7 @@
 
 I build data pipelines and machine learning applications in Python. My projects range from processing live Bluesky events to forecasting product demand from 900,000+ retail transactions.
 
-**Open to internships in data engineering and machine learning** · B.Tech Computer Science, IILM University ’28 · [LinkedIn](https://www.linkedin.com/in/jyoti-basu/)
+B.Tech Computer Science, IILM University ’28 · [LinkedIn](https://www.linkedin.com/in/jyoti-basu/)
 
 ## Two projects to start with
 
